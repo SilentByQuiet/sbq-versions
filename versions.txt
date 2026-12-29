@@ -1,7 +1,7 @@
-sbq_fireworks 1.4.1
-sbq_hud 1.0.3
-sbq_metabolism 1.0.1
+sbq_fireworks 1.4.2
+sbq_hud 1.0.4
+sbq_metabolism 1.0.2
 sbq_pedanimal 1.4.0
-sbq_pedchars 1.2.2
-sbq_stagecoach 0.2.6
-sbq_wounds 1.0.2
+sbq_pedchars 1.2.3
+sbq_stagecoach 0.2.7
+sbq_wounds 1.0.3
